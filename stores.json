@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:51:24+00:00",
+ "updated": "2026-12-02T11:47:41+00:00",
  "source": "https://webapps2.abc.utah.gov/ProdApps/ProductLocatorCore",
  "products": {
   "gin": {
@@ -33,7 +33,7 @@
   "tango": {
    "sku": "931895",
    "name": "PROVERBIAL RTD TWO TO TANGO GIN 355ml",
-   "warehouse": 1584,
+   "warehouse": 1536,
    "price": 3.99,
    "stores": 32
   },
@@ -123,7 +123,7 @@
    "rum": 4,
    "vodka": 3,
    "barrel": 5,
-   "tango": 28,
+   "tango": 27,
    "slice": 33,
    "bees": null,
    "mule": null
@@ -156,7 +156,7 @@
    "vodka": 0,
    "barrel": 5,
    "tango": 28,
-   "slice": 35,
+   "slice": 34,
    "gin": null,
    "rum": null,
    "bees": null,
@@ -239,10 +239,10 @@
    "lat": 40.586943,
    "lng": -111.895088,
    "rum": 45,
-   "vodka": 35,
+   "vodka": 34,
    "barrel": 4,
    "tango": 48,
-   "slice": 62,
+   "slice": 61,
    "gin": null,
    "bees": null,
    "mule": null
@@ -272,7 +272,7 @@
    "phone": "801-392-3091",
    "lat": 41.194546,
    "lng": -111.98532,
-   "tango": 20,
+   "tango": 16,
    "slice": 31,
    "gin": null,
    "rum": null,
@@ -293,7 +293,7 @@
    "rum": 4,
    "vodka": 2,
    "barrel": 6,
-   "slice": 37,
+   "slice": 36,
    "tango": null,
    "bees": null,
    "mule": null
@@ -392,7 +392,7 @@
    "lat": 38.558878,
    "lng": -109.54687,
    "gin": 6,
-   "rum": 5,
+   "rum": 4,
    "vodka": 4,
    "barrel": 9,
    "tango": 42,
@@ -428,7 +428,7 @@
    "rum": 5,
    "barrel": 6,
    "tango": 40,
-   "slice": 84,
+   "slice": 79,
    "gin": null,
    "vodka": null,
    "bees": null,
@@ -531,7 +531,7 @@
    "rum": 12,
    "vodka": 5,
    "barrel": 6,
-   "tango": 24,
+   "tango": 23,
    "slice": 22,
    "bees": 11,
    "mule": null
@@ -716,7 +716,7 @@
    "lng": -111.924542,
    "barrel": 8,
    "tango": 23,
-   "slice": 21,
+   "slice": 20,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -787,7 +787,7 @@
    "vodka": 6,
    "barrel": 7,
    "tango": 36,
-   "slice": 45,
+   "slice": 44,
    "bees": null,
    "mule": null
   }
