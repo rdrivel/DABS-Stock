@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:47:41+00:00",
+ "updated": "2026-12-03T15:52:03+00:00",
  "source": "https://webapps2.abc.utah.gov/ProdApps/ProductLocatorCore",
  "products": {
   "gin": {
@@ -14,14 +14,14 @@
    "name": "PROVERBIAL LOOSE LIPS RUM          750ml",
    "warehouse": 0,
    "price": 27.06,
-   "stores": 20
+   "stores": 19
   },
   "vodka": {
    "sku": "037783",
    "name": "PROVERBIAL NEVER SAY NEVER VODKA   750ml",
    "warehouse": 0,
    "price": 19.99,
-   "stores": 21
+   "stores": 19
   },
   "barrel": {
    "sku": "927870",
@@ -33,7 +33,7 @@
   "tango": {
    "sku": "931895",
    "name": "PROVERBIAL RTD TWO TO TANGO GIN 355ml",
-   "warehouse": 1536,
+   "warehouse": 1512,
    "price": 3.99,
    "stores": 32
   },
@@ -72,7 +72,7 @@
    "vodka": 3,
    "barrel": 5,
    "tango": 27,
-   "slice": 37,
+   "slice": 35,
    "rum": null,
    "bees": null,
    "mule": null
@@ -85,10 +85,10 @@
    "phone": "801-463-4939",
    "lat": 40.720158,
    "lng": -111.858193,
-   "rum": 0,
-   "vodka": 0,
    "barrel": 4,
    "gin": null,
+   "rum": null,
+   "vodka": null,
    "tango": null,
    "slice": null,
    "bees": null,
@@ -223,8 +223,8 @@
    "lng": -111.836784,
    "gin": 3,
    "rum": 4,
-   "vodka": 0,
    "barrel": 5,
+   "vodka": null,
    "tango": null,
    "slice": null,
    "bees": null,
@@ -242,7 +242,7 @@
    "vodka": 34,
    "barrel": 4,
    "tango": 48,
-   "slice": 61,
+   "slice": 60,
    "gin": null,
    "bees": null,
    "mule": null
@@ -393,10 +393,10 @@
    "lng": -109.54687,
    "gin": 6,
    "rum": 4,
-   "vodka": 4,
+   "vodka": 3,
    "barrel": 9,
-   "tango": 42,
-   "slice": 24,
+   "tango": 41,
+   "slice": 23,
    "bees": null,
    "mule": null
   },
@@ -428,7 +428,7 @@
    "rum": 5,
    "barrel": 6,
    "tango": 40,
-   "slice": 79,
+   "slice": 78,
    "gin": null,
    "vodka": null,
    "bees": null,
@@ -614,7 +614,7 @@
    "lng": -111.409652,
    "gin": 9,
    "rum": 1,
-   "tango": 29,
+   "tango": 28,
    "slice": 46,
    "mule": 0,
    "vodka": null,
@@ -680,7 +680,7 @@
    "phone": "385-423-7030",
    "lat": 41.089072,
    "lng": -112.042125,
-   "tango": 22,
+   "tango": 20,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -786,8 +786,8 @@
    "rum": 8,
    "vodka": 6,
    "barrel": 7,
-   "tango": 36,
-   "slice": 44,
+   "tango": 34,
+   "slice": 41,
    "bees": null,
    "mule": null
   }
