@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:16:26+00:00",
+ "updated": "2026-12-08T02:58:21+00:00",
  "source": "https://webapps2.abc.utah.gov/ProdApps/ProductLocatorCore",
  "products": {
   "gin": {
@@ -33,14 +33,14 @@
   "tango": {
    "sku": "931895",
    "name": "PROVERBIAL RTD TWO TO TANGO GIN 355ml",
-   "warehouse": 1512,
+   "warehouse": 1488,
    "price": 3.99,
    "stores": 32
   },
   "slice": {
    "sku": "931896",
    "name": "PROVERBIAL RTD SLICE OF HEAVEN 355ml",
-   "warehouse": 1104,
+   "warehouse": 1080,
    "price": 3.99,
    "stores": 29
   },
@@ -68,7 +68,7 @@
    "phone": "801-533-5901",
    "lat": 40.760328,
    "lng": -111.897375,
-   "gin": 11,
+   "gin": 10,
    "vodka": 2,
    "barrel": 5,
    "tango": 24,
@@ -293,7 +293,7 @@
    "rum": 4,
    "vodka": 2,
    "barrel": 6,
-   "slice": 36,
+   "slice": 35,
    "tango": null,
    "bees": null,
    "mule": null
@@ -358,7 +358,7 @@
    "lat": 40.700521,
    "lng": -111.802094,
    "barrel": 9,
-   "tango": 18,
+   "tango": 17,
    "slice": 23,
    "gin": null,
    "rum": null,
@@ -427,7 +427,7 @@
    "lng": -111.840048,
    "rum": 5,
    "barrel": 6,
-   "tango": 38,
+   "tango": 36,
    "slice": 69,
    "gin": null,
    "vodka": null,
@@ -514,8 +514,8 @@
    "rum": 3,
    "vodka": 0,
    "barrel": 3,
-   "tango": 16,
-   "slice": 15,
+   "tango": 15,
+   "slice": 14,
    "bees": null,
    "mule": null
   },
@@ -531,7 +531,7 @@
    "rum": 12,
    "vodka": 5,
    "barrel": 6,
-   "tango": 21,
+   "tango": 20,
    "slice": 20,
    "bees": 10,
    "mule": null
