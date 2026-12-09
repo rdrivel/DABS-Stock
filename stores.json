@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:58:21+00:00",
+ "updated": "2026-12-09T00:05:29+00:00",
  "source": "https://webapps2.abc.utah.gov/ProdApps/ProductLocatorCore",
  "products": {
   "gin": {
@@ -40,7 +40,7 @@
   "slice": {
    "sku": "931896",
    "name": "PROVERBIAL RTD SLICE OF HEAVEN 355ml",
-   "warehouse": 1080,
+   "warehouse": 1032,
    "price": 3.99,
    "stores": 29
   },
@@ -123,7 +123,7 @@
    "rum": 4,
    "vodka": 3,
    "barrel": 5,
-   "tango": 24,
+   "tango": 23,
    "slice": 32,
    "bees": null,
    "mule": null
@@ -514,8 +514,8 @@
    "rum": 3,
    "vodka": 0,
    "barrel": 3,
-   "tango": 15,
-   "slice": 14,
+   "tango": 13,
+   "slice": 11,
    "bees": null,
    "mule": null
   },
