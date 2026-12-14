@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:12:57+00:00",
+ "updated": "2026-12-14T04:23:17+00:00",
  "source": "https://webapps2.abc.utah.gov/ProdApps/ProductLocatorCore",
  "products": {
   "gin": {
@@ -241,7 +241,7 @@
    "rum": 45,
    "vodka": 33,
    "barrel": 4,
-   "tango": 39,
+   "tango": 38,
    "slice": 55,
    "gin": null,
    "bees": null,
