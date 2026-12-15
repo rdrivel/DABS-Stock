@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T04:23:17+00:00",
+ "updated": "2026-12-15T10:48:36+00:00",
  "source": "https://webapps2.abc.utah.gov/ProdApps/ProductLocatorCore",
  "products": {
   "gin": {
    "sku": "924335",
    "name": "PROVERBIAL NO REST FOR WICKED GIN  750ml",
-   "warehouse": 120,
+   "warehouse": 114,
    "price": 37.84,
    "stores": 18
   },
@@ -33,14 +33,14 @@
   "tango": {
    "sku": "931895",
    "name": "PROVERBIAL RTD TWO TO TANGO GIN 355ml",
-   "warehouse": 1464,
+   "warehouse": 1440,
    "price": 3.99,
    "stores": 32
   },
   "slice": {
    "sku": "931896",
    "name": "PROVERBIAL RTD SLICE OF HEAVEN 355ml",
-   "warehouse": 984,
+   "warehouse": 960,
    "price": 3.99,
    "stores": 29
   },
@@ -72,7 +72,7 @@
    "vodka": 2,
    "barrel": 4,
    "tango": 45,
-   "slice": 19,
+   "slice": 43,
    "rum": null,
    "bees": null,
    "mule": null
@@ -120,11 +120,11 @@
    "lat": 40.739595,
    "lng": -111.82617,
    "gin": 8,
-   "rum": 4,
+   "rum": 2,
    "vodka": 3,
    "barrel": 5,
    "tango": 21,
-   "slice": 28,
+   "slice": 27,
    "bees": null,
    "mule": null
   },
@@ -242,7 +242,7 @@
    "vodka": 33,
    "barrel": 4,
    "tango": 38,
-   "slice": 55,
+   "slice": 50,
    "gin": null,
    "bees": null,
    "mule": null
@@ -513,8 +513,8 @@
    "gin": 16,
    "rum": 3,
    "barrel": 3,
-   "tango": 1,
-   "slice": 28,
+   "tango": 24,
+   "slice": 27,
    "vodka": null,
    "bees": null,
    "mule": null
@@ -531,9 +531,9 @@
    "rum": 12,
    "vodka": 5,
    "barrel": 6,
-   "tango": 19,
+   "tango": 17,
    "slice": 20,
-   "bees": 10,
+   "bees": 6,
    "mule": null
   },
   {
@@ -545,7 +545,7 @@
    "lat": 37.111093,
    "lng": -113.564253,
    "gin": 12,
-   "rum": 5,
+   "rum": 4,
    "vodka": 2,
    "barrel": 4,
    "tango": 6,
@@ -562,8 +562,8 @@
    "lat": 40.509256,
    "lng": -111.981285,
    "barrel": 4,
-   "tango": 9,
-   "slice": 18,
+   "tango": 7,
+   "slice": 15,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -630,8 +630,8 @@
    "lat": 40.356047,
    "lng": -111.762417,
    "barrel": 4,
-   "tango": 40,
-   "slice": 31,
+   "tango": 39,
+   "slice": 30,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -770,7 +770,7 @@
    "vodka": 6,
    "barrel": 8,
    "tango": 51,
-   "slice": 24,
+   "slice": 23,
    "bees": null,
    "mule": null
   },
