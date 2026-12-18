@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:25:35+00:00",
+ "updated": "2026-12-18T18:07:14+00:00",
  "source": "https://webapps2.abc.utah.gov/ProdApps/ProductLocatorCore",
  "products": {
   "gin": {
@@ -33,14 +33,14 @@
   "tango": {
    "sku": "931895",
    "name": "PROVERBIAL RTD TWO TO TANGO GIN 355ml",
-   "warehouse": 1416,
+   "warehouse": 1344,
    "price": 3.99,
    "stores": 32
   },
   "slice": {
    "sku": "931896",
    "name": "PROVERBIAL RTD SLICE OF HEAVEN 355ml",
-   "warehouse": 864,
+   "warehouse": 792,
    "price": 3.99,
    "stores": 29
   },
@@ -71,7 +71,7 @@
    "gin": 9,
    "vodka": 2,
    "barrel": 4,
-   "tango": 41,
+   "tango": 40,
    "slice": 42,
    "rum": null,
    "bees": null,
@@ -359,7 +359,7 @@
    "lng": -111.802094,
    "barrel": 9,
    "tango": 36,
-   "slice": 16,
+   "slice": 14,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -392,7 +392,7 @@
    "lat": 38.558878,
    "lng": -109.54687,
    "gin": 6,
-   "rum": 4,
+   "rum": 3,
    "vodka": 3,
    "barrel": 9,
    "tango": 41,
@@ -428,7 +428,7 @@
    "rum": 5,
    "barrel": 6,
    "tango": 28,
-   "slice": 58,
+   "slice": 55,
    "gin": null,
    "vodka": null,
    "bees": null,
@@ -513,8 +513,8 @@
    "gin": 16,
    "rum": 3,
    "barrel": 3,
-   "tango": 24,
-   "slice": 18,
+   "tango": 22,
+   "slice": 16,
    "vodka": null,
    "bees": null,
    "mule": null
@@ -563,7 +563,7 @@
    "lng": -111.981285,
    "barrel": 4,
    "tango": 7,
-   "slice": 15,
+   "slice": 39,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -630,7 +630,7 @@
    "lat": 40.356047,
    "lng": -111.762417,
    "barrel": 4,
-   "tango": 35,
+   "tango": 31,
    "slice": 30,
    "gin": null,
    "rum": null,
@@ -650,8 +650,8 @@
    "rum": 8,
    "vodka": 6,
    "barrel": 5,
-   "tango": 21,
-   "slice": 15,
+   "tango": 16,
+   "slice": 13,
    "bees": null,
    "mule": null
   },
@@ -753,7 +753,7 @@
    "vodka": 6,
    "barrel": 3,
    "tango": 59,
-   "slice": 41,
+   "slice": 40,
    "bees": null,
    "mule": null
   },
@@ -766,11 +766,11 @@
    "lat": 40.580098,
    "lng": -111.839075,
    "gin": 8,
-   "rum": 5,
+   "rum": 4,
    "vodka": 6,
    "barrel": 8,
    "tango": 49,
-   "slice": 47,
+   "slice": 46,
    "bees": null,
    "mule": null
   },
@@ -787,7 +787,7 @@
    "vodka": 6,
    "barrel": 7,
    "tango": 32,
-   "slice": 28,
+   "slice": 52,
    "bees": null,
    "mule": null
   }
