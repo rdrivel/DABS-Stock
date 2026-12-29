@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:21:43+00:00",
+ "updated": "2026-12-29T20:46:27+00:00",
  "source": "https://webapps2.abc.utah.gov/ProdApps/ProductLocatorCore",
  "products": {
   "gin": {
@@ -26,21 +26,21 @@
   "barrel": {
    "sku": "927870",
    "name": "PROVERBIAL KNOCK ON WOOD BARREL RUM  750",
-   "warehouse": 6,
+   "warehouse": 0,
    "price": 54.94,
    "stores": 30
   },
   "tango": {
    "sku": "931895",
    "name": "PROVERBIAL RTD TWO TO TANGO GIN 355ml",
-   "warehouse": 1176,
+   "warehouse": 1152,
    "price": 3.99,
    "stores": 32
   },
   "slice": {
    "sku": "931896",
    "name": "PROVERBIAL RTD SLICE OF HEAVEN 355ml",
-   "warehouse": 648,
+   "warehouse": 600,
    "price": 3.99,
    "stores": 29
   },
@@ -69,7 +69,7 @@
    "lat": 40.760328,
    "lng": -111.897375,
    "gin": 8,
-   "vodka": 2,
+   "vodka": 1,
    "barrel": 4,
    "tango": 43,
    "slice": 24,
@@ -154,7 +154,7 @@
    "lat": 40.661852,
    "lng": -111.889024,
    "barrel": 5,
-   "tango": 24,
+   "tango": 23,
    "slice": 37,
    "gin": null,
    "rum": null,
@@ -273,7 +273,7 @@
    "lat": 41.194546,
    "lng": -111.98532,
    "tango": 39,
-   "slice": 50,
+   "slice": 48,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -307,7 +307,7 @@
    "lat": 41.509684,
    "lng": -112.016752,
    "tango": 26,
-   "slice": 32,
+   "slice": 31,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -395,7 +395,7 @@
    "rum": 3,
    "vodka": 2,
    "barrel": 9,
-   "tango": 41,
+   "tango": 39,
    "slice": 39,
    "bees": null,
    "mule": null
@@ -551,7 +551,7 @@
    "tango": 6,
    "slice": 23,
    "bees": 5,
-   "mule": 6
+   "mule": 4
   },
   {
    "id": "0040",
@@ -631,7 +631,7 @@
    "lng": -111.762417,
    "barrel": 4,
    "tango": 40,
-   "slice": 46,
+   "slice": 45,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -716,7 +716,7 @@
    "lng": -111.924542,
    "barrel": 8,
    "tango": 21,
-   "slice": 18,
+   "slice": 17,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -769,8 +769,8 @@
    "rum": 4,
    "vodka": 6,
    "barrel": 8,
-   "tango": 42,
-   "slice": 39,
+   "tango": 38,
+   "slice": 38,
    "bees": null,
    "mule": null
   },
@@ -782,12 +782,12 @@
    "phone": "801-629-5880",
    "lat": 41.244428,
    "lng": -112.006896,
-   "gin": 8,
+   "gin": 7,
    "rum": 8,
    "vodka": 6,
    "barrel": 7,
    "tango": 28,
-   "slice": 41,
+   "slice": 40,
    "bees": null,
    "mule": null
   }
