@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:46:27+00:00",
+ "updated": "2026-12-30T23:40:07+00:00",
  "source": "https://webapps2.abc.utah.gov/ProdApps/ProductLocatorCore",
  "products": {
   "gin": {
@@ -33,14 +33,14 @@
   "tango": {
    "sku": "931895",
    "name": "PROVERBIAL RTD TWO TO TANGO GIN 355ml",
-   "warehouse": 1152,
+   "warehouse": 1128,
    "price": 3.99,
    "stores": 32
   },
   "slice": {
    "sku": "931896",
    "name": "PROVERBIAL RTD SLICE OF HEAVEN 355ml",
-   "warehouse": 600,
+   "warehouse": 576,
    "price": 3.99,
    "stores": 29
   },
@@ -56,7 +56,7 @@
    "name": "PROVERBIAL LEAD A MULE TO WATER VODKA MU",
    "warehouse": 0,
    "price": 3.99,
-   "stores": 5
+   "stores": 4
   }
  },
  "stores": [
@@ -71,8 +71,8 @@
    "gin": 8,
    "vodka": 1,
    "barrel": 4,
-   "tango": 43,
-   "slice": 24,
+   "tango": 42,
+   "slice": 47,
    "rum": null,
    "bees": null,
    "mule": null
@@ -154,8 +154,8 @@
    "lat": 40.661852,
    "lng": -111.889024,
    "barrel": 5,
-   "tango": 23,
-   "slice": 37,
+   "tango": 47,
+   "slice": 35,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -242,7 +242,7 @@
    "vodka": 31,
    "barrel": 4,
    "tango": 24,
-   "slice": 57,
+   "slice": 53,
    "gin": null,
    "bees": null,
    "mule": null
@@ -358,8 +358,8 @@
    "lat": 40.700521,
    "lng": -111.802094,
    "barrel": 7,
-   "tango": 30,
-   "slice": 33,
+   "tango": 26,
+   "slice": 29,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -425,10 +425,10 @@
    "phone": "801-278-3572",
    "lat": 40.66576,
    "lng": -111.840048,
-   "rum": 5,
+   "rum": 4,
    "barrel": 6,
-   "tango": 38,
-   "slice": 84,
+   "tango": 30,
+   "slice": 81,
    "gin": null,
    "vodka": null,
    "bees": null,
@@ -442,7 +442,7 @@
    "phone": "801-546-1151",
    "lat": 41.06856,
    "lng": -111.977673,
-   "tango": 9,
+   "tango": 33,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -460,7 +460,7 @@
    "lat": 40.489538,
    "lng": -111.891543,
    "rum": 5,
-   "vodka": 35,
+   "vodka": 33,
    "barrel": 4,
    "mule": 2,
    "gin": null,
@@ -531,7 +531,7 @@
    "rum": 12,
    "vodka": 5,
    "barrel": 6,
-   "tango": 11,
+   "tango": 8,
    "slice": 19,
    "bees": 6,
    "mule": null
@@ -549,7 +549,7 @@
    "vodka": 2,
    "barrel": 4,
    "tango": 6,
-   "slice": 23,
+   "slice": 22,
    "bees": 5,
    "mule": 4
   },
@@ -578,7 +578,7 @@
    "phone": "801-412-9972",
    "lat": 40.735676,
    "lng": -111.899262,
-   "gin": 7,
+   "gin": 6,
    "rum": null,
    "vodka": null,
    "barrel": null,
@@ -614,12 +614,12 @@
    "lng": -111.409652,
    "gin": 9,
    "rum": 1,
-   "tango": 28,
+   "tango": 27,
    "slice": 24,
-   "mule": 0,
    "vodka": null,
    "barrel": null,
-   "bees": null
+   "bees": null,
+   "mule": null
   },
   {
    "id": "0044",
@@ -631,7 +631,7 @@
    "lng": -111.762417,
    "barrel": 4,
    "tango": 40,
-   "slice": 45,
+   "slice": 43,
    "gin": null,
    "rum": null,
    "vodka": null,
@@ -769,7 +769,7 @@
    "rum": 4,
    "vodka": 6,
    "barrel": 8,
-   "tango": 38,
+   "tango": 36,
    "slice": 38,
    "bees": null,
    "mule": null
@@ -786,7 +786,7 @@
    "rum": 8,
    "vodka": 6,
    "barrel": 7,
-   "tango": 28,
+   "tango": 24,
    "slice": 40,
    "bees": null,
    "mule": null
